@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+}
+.box {
+    width: 600px;
+    border: 1px solid black;
+    margin: 10px auto;
+
+    border-bottom-right-radius: 25px;
+}
+.main-news {
+    background-color: rgba(128, 128, 128, 0.242);
+    padding: 10px;
+}
+.main-news>a>img {
+    width: 100%;
+}
+.other-link {
+    padding: 20px 40px;
+}
+.other-link>ul>li {
+    padding-bottom: 15px;
+}
